@@ -1,0 +1,236 @@
+[
+  {
+    "debug": "Starting connection with timeout of 30000ms",
+    "timestamp": "2025-09-23T07:57:19.151Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Successfully connected to ws-ide server in 55ms",
+    "timestamp": "2025-09-23T07:57:19.186Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Connection established with capabilities: {\"hasTools\":true,\"hasPrompts\":false,\"hasResources\":false,\"serverVersion\":{\"name\":\"Claude Code VSCode MCP\",\"version\":\"1.0.120\"}}",
+    "timestamp": "2025-09-23T07:57:19.186Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T07:57:43.041Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 25ms",
+    "timestamp": "2025-09-23T07:57:43.066Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T07:57:45.755Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 9ms",
+    "timestamp": "2025-09-23T07:57:45.764Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T07:57:48.497Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 13ms",
+    "timestamp": "2025-09-23T07:57:48.510Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:01:33.255Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 15ms",
+    "timestamp": "2025-09-23T08:01:33.270Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T08:01:33.296Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 17ms",
+    "timestamp": "2025-09-23T08:01:33.313Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:10:05.421Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 11ms",
+    "timestamp": "2025-09-23T08:10:05.432Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T08:10:05.459Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 17ms",
+    "timestamp": "2025-09-23T08:10:05.476Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:10:08.862Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 7ms",
+    "timestamp": "2025-09-23T08:10:08.869Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:10:11.593Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 8ms",
+    "timestamp": "2025-09-23T08:10:11.601Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:10:14.506Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 11ms",
+    "timestamp": "2025-09-23T08:10:14.517Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:11:06.383Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 10ms",
+    "timestamp": "2025-09-23T08:11:06.393Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T08:11:06.415Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 17ms",
+    "timestamp": "2025-09-23T08:11:06.432Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:11:09.498Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 15ms",
+    "timestamp": "2025-09-23T08:11:09.513Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:11:12.259Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 9ms",
+    "timestamp": "2025-09-23T08:11:12.267Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:12:31.917Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 9ms",
+    "timestamp": "2025-09-23T08:12:31.926Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T08:12:31.949Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 20ms",
+    "timestamp": "2025-09-23T08:12:31.969Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:12:35.452Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 16ms",
+    "timestamp": "2025-09-23T08:12:35.468Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T08:12:38.073Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 10ms",
+    "timestamp": "2025-09-23T08:12:38.083Z",
+    "sessionId": "1b847297-c109-4c09-a9c1-c722b306244b",
+    "cwd": "/home/izen/push_swap"
+  }
+]

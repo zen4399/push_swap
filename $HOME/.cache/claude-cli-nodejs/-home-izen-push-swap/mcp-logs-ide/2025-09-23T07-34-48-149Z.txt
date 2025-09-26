@@ -1,0 +1,44 @@
+[
+  {
+    "debug": "Starting connection with timeout of 30000ms",
+    "timestamp": "2025-09-23T07:34:48.988Z",
+    "sessionId": "0f3f6802-df3c-4a17-a665-76377f4ae524",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Successfully connected to ws-ide server in 60ms",
+    "timestamp": "2025-09-23T07:34:49.028Z",
+    "sessionId": "0f3f6802-df3c-4a17-a665-76377f4ae524",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Connection established with capabilities: {\"hasTools\":true,\"hasPrompts\":false,\"hasResources\":false,\"serverVersion\":{\"name\":\"Claude Code VSCode MCP\",\"version\":\"1.0.120\"}}",
+    "timestamp": "2025-09-23T07:34:49.028Z",
+    "sessionId": "0f3f6802-df3c-4a17-a665-76377f4ae524",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T07:36:53.455Z",
+    "sessionId": "0f3f6802-df3c-4a17-a665-76377f4ae524",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 22ms",
+    "timestamp": "2025-09-23T07:36:53.476Z",
+    "sessionId": "0f3f6802-df3c-4a17-a665-76377f4ae524",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T07:36:55.974Z",
+    "sessionId": "0f3f6802-df3c-4a17-a665-76377f4ae524",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 13ms",
+    "timestamp": "2025-09-23T07:36:55.987Z",
+    "sessionId": "0f3f6802-df3c-4a17-a665-76377f4ae524",
+    "cwd": "/home/izen/push_swap"
+  }
+]

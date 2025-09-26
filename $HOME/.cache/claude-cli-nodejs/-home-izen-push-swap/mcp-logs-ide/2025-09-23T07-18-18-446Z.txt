@@ -1,0 +1,116 @@
+[
+  {
+    "debug": "Starting connection with timeout of 30000ms",
+    "timestamp": "2025-09-23T07:18:19.403Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Successfully connected to ws-ide server in 59ms",
+    "timestamp": "2025-09-23T07:18:19.441Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Connection established with capabilities: {\"hasTools\":true,\"hasPrompts\":false,\"hasResources\":false,\"serverVersion\":{\"name\":\"Claude Code VSCode MCP\",\"version\":\"1.0.120\"}}",
+    "timestamp": "2025-09-23T07:18:19.442Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T07:18:30.702Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 22ms",
+    "timestamp": "2025-09-23T07:18:30.724Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T07:18:33.742Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 8ms",
+    "timestamp": "2025-09-23T07:18:33.750Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T07:25:28.460Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 13ms",
+    "timestamp": "2025-09-23T07:25:28.473Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T07:25:28.498Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 15ms",
+    "timestamp": "2025-09-23T07:25:28.513Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T07:31:02.548Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 12ms",
+    "timestamp": "2025-09-23T07:31:02.560Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T07:31:02.583Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 18ms",
+    "timestamp": "2025-09-23T07:31:02.601Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: getDiagnostics",
+    "timestamp": "2025-09-23T07:33:15.870Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'getDiagnostics' completed successfully in 7ms",
+    "timestamp": "2025-09-23T07:33:15.877Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-23T07:33:15.896Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 18ms",
+    "timestamp": "2025-09-23T07:33:15.914Z",
+    "sessionId": "ab06205e-b22c-475f-9000-26eec20f12b3",
+    "cwd": "/home/izen/push_swap"
+  }
+]

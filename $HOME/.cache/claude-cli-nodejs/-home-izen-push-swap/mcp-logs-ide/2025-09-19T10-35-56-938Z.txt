@@ -1,0 +1,20 @@
+[
+  {
+    "debug": "Starting connection with timeout of 30000ms",
+    "timestamp": "2025-09-19T10:35:57.738Z",
+    "sessionId": "a3377d4f-0026-4133-93d0-be81b29c7b04",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Successfully connected to ws-ide server in 18ms",
+    "timestamp": "2025-09-19T10:35:57.751Z",
+    "sessionId": "a3377d4f-0026-4133-93d0-be81b29c7b04",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Connection established with capabilities: {\"hasTools\":true,\"hasPrompts\":false,\"hasResources\":false,\"serverVersion\":{\"name\":\"Claude Code VSCode MCP\",\"version\":\"1.0.119\"}}",
+    "timestamp": "2025-09-19T10:35:57.752Z",
+    "sessionId": "a3377d4f-0026-4133-93d0-be81b29c7b04",
+    "cwd": "/home/izen/push_swap"
+  }
+]

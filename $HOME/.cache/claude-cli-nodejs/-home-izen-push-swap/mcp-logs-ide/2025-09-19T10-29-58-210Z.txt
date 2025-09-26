@@ -1,0 +1,32 @@
+[
+  {
+    "debug": "Starting connection with timeout of 30000ms",
+    "timestamp": "2025-09-19T10:30:04.543Z",
+    "sessionId": "5d0509ce-85b7-4e3f-86e8-8f8e9f5366e4",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Successfully connected to ws-ide server in 22ms",
+    "timestamp": "2025-09-19T10:30:04.560Z",
+    "sessionId": "5d0509ce-85b7-4e3f-86e8-8f8e9f5366e4",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Connection established with capabilities: {\"hasTools\":true,\"hasPrompts\":false,\"hasResources\":false,\"serverVersion\":{\"name\":\"Claude Code VSCode MCP\",\"version\":\"1.0.119\"}}",
+    "timestamp": "2025-09-19T10:30:04.560Z",
+    "sessionId": "5d0509ce-85b7-4e3f-86e8-8f8e9f5366e4",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Calling MCP tool: closeAllDiffTabs",
+    "timestamp": "2025-09-19T10:30:13.049Z",
+    "sessionId": "5d0509ce-85b7-4e3f-86e8-8f8e9f5366e4",
+    "cwd": "/home/izen/push_swap"
+  },
+  {
+    "debug": "Tool 'closeAllDiffTabs' completed successfully in 26ms",
+    "timestamp": "2025-09-19T10:30:13.075Z",
+    "sessionId": "5d0509ce-85b7-4e3f-86e8-8f8e9f5366e4",
+    "cwd": "/home/izen/push_swap"
+  }
+]
